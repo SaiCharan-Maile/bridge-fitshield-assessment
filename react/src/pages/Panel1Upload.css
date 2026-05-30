@@ -1,0 +1,275 @@
+.p1-container {
+  max-width: 560px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.p1-welcome-card {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 12px;
+  padding: 20px 24px;
+}
+
+.p1-welcome-card h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: #111827;
+}
+
+.p1-welcome-card p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.p1-plan-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.p1-plan-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.p1-plan-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #111827;
+}
+
+.p1-plan-price {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.p1-plan-validity {
+  font-size: 13px;
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.p1-dropzone {
+  border: 2px dashed #d1d5db;
+  border-radius: 12px;
+  padding: 40px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+  background: #fafafa;
+}
+
+.p1-dropzone:hover,
+.p1-dropzone.dragover {
+  border-color: #16a34a;
+  background: #f0fdf4;
+}
+
+.p1-dropzone.has-file {
+  border-color: #16a34a;
+  background: #f0fdf4;
+}
+
+.p1-dropzone-placeholder p {
+  margin: 8px 0 0;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.p1-upload-sub {
+  font-size: 12px !important;
+  color: #9ca3af !important;
+}
+
+.p1-upload-icon {
+  font-size: 32px;
+}
+
+.p1-file-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.p1-file-icon {
+  font-size: 32px;
+}
+
+.p1-file-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #111827;
+}
+
+.p1-file-size {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.p1-upload-btn {
+  padding: 14px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  transition: background 0.2s;
+}
+
+.p1-upload-btn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.p1-upload-btn:not(:disabled):hover {
+  background: #15803d;
+}
+
+.p1-spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.p1-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.p1-error button {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* Processing screen */
+.p1-processing {
+  max-width: 560px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.p1-status-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  padding: 8px 20px;
+}
+
+.p1-status-step {
+  font-size: 13px;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.p1-status-step.done {
+  color: #16a34a;
+}
+
+.p1-status-step.active {
+  color: #f59e0b;
+  font-weight: 700;
+}
+
+.p1-status-arrow {
+  color: #d1d5db;
+  font-size: 12px;
+}
+
+.p1-timer-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 40px 48px;
+  text-align: center;
+  width: 100%;
+}
+
+.p1-timer-label {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0 0 24px;
+}
+
+.p1-timer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.p1-time-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.p1-time-number {
+  font-size: 48px;
+  font-weight: 700;
+  color: #111827;
+  font-variant-numeric: tabular-nums;
+}
+
+.p1-time-unit {
+  font-size: 11px;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.p1-time-colon {
+  font-size: 40px;
+  font-weight: 700;
+  color: #d1d5db;
+  margin-bottom: 16px;
+}
+
+.p1-timer-sub {
+  margin: 24px 0 0;
+  font-size: 13px;
+  color: #9ca3af;
+}

@@ -1,0 +1,334 @@
+.p2-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.p2-status-bar {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.p2-status-left {
+  display: flex;
+  gap: 20px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.p2-restaurant {
+  font-weight: 600;
+  color: #111827;
+}
+
+.p2-status-badge {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.p2-status-badge.pending {
+  background: #fef9c3;
+  color: #b45309;
+}
+
+.p2-status-badge.sending {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.p2-status-badge.sent {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.p2-action-bar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.p2-add-btn {
+  padding: 8px 16px;
+  border: 1px solid #d1d5db;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #000;
+}
+
+.p2-send-btn {
+  padding: 8px 16px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.p2-send-btn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.p2-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.p2-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.p2-panel-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 4px;
+}
+
+.p2-ocr-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.p2-ocr-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+  margin: 0;
+}
+
+.p2-ocr-ingredients {
+  font-size: 12px;
+  color: #9ca3af;
+  margin: 0;
+}
+
+.p2-ocr-price {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.p2-dish-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.p2-dish-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.p2-dish-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #111827;
+}
+
+.p2-dish-badges {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.p2-edited-badge {
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.p2-dish-ingredients {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 8px;
+}
+
+.p2-nutrition {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.p2-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.p2-tag {
+  background: #f3f4f6;
+  color: #374151;
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.p2-dish-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.p2-edit-btn {
+  padding: 5px 14px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.p2-delete-btn {
+  padding: 5px 14px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.p2-cancel-btn {
+  padding: 5px 14px;
+  background: #f3f4f6;
+  color: #374151;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.p2-save-btn {
+  padding: 5px 14px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.p2-save-btn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.p2-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.p2-edit-form input {
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.p2-edit-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.p2-skeleton {
+  height: 80px;
+  background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+  border-radius: 10px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.p2-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.p2-dialog {
+  background: white;
+  border-radius: 14px;
+  padding: 28px 32px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.p2-dialog p {
+  margin: 0;
+  font-size: 15px;
+  color: #111827;
+}
+
+.p2-dialog h4 {
+  margin: 0;
+  font-size: 16px;
+  color: #111827;
+}
+
+.p2-dialog-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.p2-skeleton {
+  height: 80px;
+  background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+  border-radius: 10px;
+}
